@@ -1,0 +1,7 @@
+{
+	"pack": {
+		"description": "Jungle Leaves have the same chance to drop saplings as all other leaves",
+    "min_format": [107, 1],
+    "max_format": [107, 1]
+	}
+}
